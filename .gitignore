@@ -1,0 +1,27 @@
+# Build output
+build/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+
+# IDE
+.vs/
+*.suo
+*.sdf
+*.user
+*.VC.db
+*.VC.opendb
+
+# macOS
+.DS_Store
+
+# Linux
+*.o
+*.out
